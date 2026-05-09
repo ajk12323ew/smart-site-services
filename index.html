@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="SmartSite Services offers Web Development Services and Website Repair Solutions."
+  />
+  <title>SmartSite Services | Web Development & Website Repair</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Loading animation shown before content -->
+  <div id="loader" class="loader-wrapper">
+    <div class="spinner"></div>
+    <p>Loading SmartSite Services...</p>
+  </div>
+
+  <!-- Scroll progress button -->
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <header id="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">SmartSite<span> Services</span></a>
+
+      <button id="navToggle" class="nav-toggle" aria-label="Open navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark and light mode">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Trusted by growing businesses</p>
+          <h1>Building & Repairing Your Digital Presence</h1>
+          <p>
+            SmartSite Services helps brands launch modern websites and rescue broken ones
+            with fast, reliable, and user-focused solutions.
+          </p>
+          <a href="#contact" class="btn btn-primary">Get Started Today</a>
+        </div>
+        <div class="hero-image reveal">
+          <img
+            src="Screenshot (4).png"
+            alt="SmartSite Services hero visual"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>About Us</h2>
+          <p>We build high-performing websites and fix critical web issues with precision.</p>
+        </div>
+        <div class="about-grid">
+          <article class="about-card reveal">
+            <h3>Who We Are</h3>
+            <p>
+              SmartSite Services is a passionate team of developers, designers, and digital
+              strategists dedicated to delivering modern web experiences.
+            </p>
+          </article>
+          <article class="about-card reveal">
+            <h3>Our Mission</h3>
+            <p>
+              Our mission is to help businesses grow online by creating beautiful websites
+              and repairing underperforming platforms quickly and effectively.
+            </p>
+          </article>
+          <article class="about-card reveal">
+            <h3>Our Team</h3>
+            <p>
+              From frontend specialists to performance engineers, our team combines
+              creativity and technical expertise to solve real-world digital challenges.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Our Services</h2>
+          <p>Complete digital solutions from development to maintenance and optimization.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <i class="fa-solid fa-code"></i>
+            <h3>Web Development</h3>
+            <p>Custom, responsive websites built for performance, scalability, and impact.</p>
+          </article>
+          <article class="service-card reveal">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <h3>Website Repair</h3>
+            <p>Fix broken layouts, outdated code, and functionality issues across devices.</p>
+          </article>
+          <article class="service-card reveal">
+            <i class="fa-solid fa-bug"></i>
+            <h3>Bug Fixing</h3>
+            <p>Identify and resolve frontend and backend bugs with robust QA workflows.</p>
+          </article>
+          <article class="service-card reveal">
+            <i class="fa-solid fa-gauge-high"></i>
+            <h3>Speed Optimization</h3>
+            <p>Improve load times and Core Web Vitals for better UX and search ranking.</p>
+          </article>
+          <article class="service-card reveal">
+            <i class="fa-solid fa-magnifying-glass-chart"></i>
+            <h3>SEO Improvements</h3>
+            <p>Enhance visibility with technical SEO, content structure, and metadata tuning.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Portfolio</h2>
+          <p>Sample projects delivered for startups, agencies, and enterprise clients.</p>
+        </div>
+        <div class="portfolio-grid">
+          <article class="portfolio-item reveal">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Ecommerce Revamp dashboard project" />
+            <div class="overlay">
+              <h3>Ecommerce Revamp</h3>
+              <p>Redesigned storefront and checkout flow.</p>
+            </div>
+          </article>
+          <article class="portfolio-item reveal">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Corporate Website modern design project" />
+            <div class="overlay">
+              <h3>Corporate Website</h3>
+              <p>Modern brand site with CMS integration.</p>
+            </div>
+          </article>
+          <article class="portfolio-item reveal">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="SaaS Platform performance optimization project" />
+            <div class="overlay">
+              <h3>SaaS Platform Fixes</h3>
+              <p>Performance and stability improvements.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section pricing">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Pricing Plans</h2>
+          <p>Simple and transparent pricing tailored to your project needs.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <h3>Basic</h3>
+            <p class="price">$199</p>
+            <ul>
+              <li>Landing Page Setup</li>
+              <li>Basic Bug Fixing</li>
+              <li>Responsive Design</li>
+              <li>Email Support</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Choose Basic</a>
+          </article>
+          <article class="price-card featured reveal">
+            <span class="badge">Most Popular</span>
+            <h3>Standard</h3>
+            <p class="price">$499</p>
+            <ul>
+              <li>Multi-page Website</li>
+              <li>Full Website Repair</li>
+              <li>Speed Optimization</li>
+              <li>Priority Support</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Choose Standard</a>
+          </article>
+          <article class="price-card reveal">
+            <h3>Premium</h3>
+            <p class="price">$999</p>
+            <ul>
+              <li>Custom Web App Build</li>
+              <li>Advanced Bug Fixing</li>
+              <li>Technical SEO Setup</li>
+              <li>Dedicated Consultant</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Choose Premium</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Testimonials</h2>
+          <p>What our clients say about working with WebFix Solutions.</p>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <p>"SmartSite Services rebuilt our site and doubled our conversion rate in weeks."</p>
+            <h4></h4>
+          </article>
+          <article class="testimonial-card reveal">
+            <p>"Fast turnaround, clear communication, and excellent technical support."</p>
+            <h4>/h4>
+          </article>
+          <article class="testimonial-card reveal">
+            <p>"They fixed years of issues and dramatically improved site speed."</p>
+            <h4></h4>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Frequently Asked Questions</h2>
+          <p>Quick answers to common questions about our services.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>How long does a website repair usually take?</summary>
+            <p>Most repairs are completed within 2-7 business days depending on complexity.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Can you optimize an existing website without redesigning it?</summary>
+            <p>Yes, we can improve speed, SEO, and stability while preserving your current design.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Do you provide ongoing maintenance?</summary>
+            <p>Absolutely. We offer monthly maintenance and monitoring plans for long-term support.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Contact Us</h2>
+          <p>Tell us about your project and we will get back to you shortly.</p>
+        </div>
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form reveal" novalidate>
+            <div class="input-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" />
+              <small class="error-message"></small>
+            </div>
+            <div class="input-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+              <small class="error-message"></small>
+            </div>
+            <div class="input-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="How can we help?"></textarea>
+              <small class="error-message"></small>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </form>
+          <div class="map-wrap reveal">
+            <iframe
+              title="Google Map showing company location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.1804927140215!2d77.25908837456882!3d28.534294088536733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce1003294466d%3A0x79a919233e443356!2sAbhishek%20jha!5e0!3m2!1sen!2sin!4v1776940941432!5m2!1sen!2sin"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>SmartSite Servicess</h3>
+        <p>Building and repairing websites that grow your digital presence.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <ul>
+          <li>Email: abhishek23200723@gmail.com</li>
+          <li>Phone: +91 9953148174</li>
+          <li>Location: kalka ji , New Delhi</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 SmartSite Services. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
